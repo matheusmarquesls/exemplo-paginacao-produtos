@@ -1,0 +1,10 @@
+INSERT INTO products(nome,preco) VALUES ('Notebook', 3500.00);
+INSERT INTO products(nome,preco) VALUES ('SmartPhone', 13500.00);
+INSERT INTO products(nome,preco) VALUES ('Monitor', 700.00);
+INSERT INTO products(nome,preco) VALUES ('Mouse', 200.00);
+INSERT INTO products(nome,preco) VALUES ('Teclado', 900.00);
+INSERT INTO products(nome,preco) VALUES ('WebCam', 1200.00);
+INSERT INTO products(nome,preco) VALUES ('Headset', 1500.00);
+INSERT INTO products(nome,preco) VALUES ('Cabo HDMI', 600.00);
+INSERT INTO products(nome,preco) VALUES ('Cabo USB', 30.00);
+INSERT INTO products(nome,preco) VALUES ('Pilha', 80.00);
